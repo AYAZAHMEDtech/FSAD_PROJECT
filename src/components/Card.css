@@ -1,0 +1,72 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  border-color: #667eea;
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.card-description {
+  color: #718096;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.card.action-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.card.action-card .card-title,
+.card.action-card .card-description {
+  color: white;
+}
+
+.card.success-card {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+}
+
+.card.success-card .card-title,
+.card.success-card .card-description {
+  color: white;
+}
+
+.card.info-card {
+  background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+}
+
+.card.info-card .card-title,
+.card.info-card .card-description {
+  color: white;
+}
+
+.card.warning-card {
+  background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
+}
+
+.card.warning-card .card-title,
+.card.warning-card .card-description {
+  color: white;
+}
